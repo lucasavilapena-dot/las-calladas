@@ -1,0 +1,8 @@
+{
+  "name": "las-calladas",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Las Calladas: terror en primera persona para el navegador",
+  "scripts": { "compilar": "node compilar.mjs", "revisar": "npx -y eslint@9 src" },
+  "dependencies": { "esbuild": "0.28.2", "three": "0.170.0" }
+}
